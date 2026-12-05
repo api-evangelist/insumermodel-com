@@ -1,4 +1,4 @@
-# insumermodel-com
+# InsumerAPI
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,11 +66,11 @@
 
 InsumerAPI, built by The Insumer Model™, provides condition‑based wallet authentication for developers and AI agents across 37 blockchain networks. By sending a wallet address and a programmable condition, callers receive an ECDSA‑signed boolean attestation that can be verified offline. The service never exposes wallet balances and supports optional Merkle proofs for on‑chain verification. It offers endpoints for token balance checks, NFT ownership, EAS attestations, custom view calls, and compliance templates, all secured without shared secrets or identity‑first credentials. Products are available for stores, clubs, and communities, and the platform is licensed to partners such as Skye Meta.
 
-**Areas:** Wallet Auth · Blockchain · AI Agents · Condition-Based Access · Crypto · Developer Tools
+**Areas:** Wallet Auth · Blockchain · AI Agents · Condition-Based Access · Cryptocurrency · Developer Tools
 
-## insumermodel-com on APIs.io
+## InsumerAPI on APIs.io
 
-Everything profiled for insumermodel-com is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/insumermodel-com/](https://apis.io/providers/insumermodel-com/)** — or go straight to one of the APIs or properties below.
+Everything profiled for InsumerAPI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/insumermodel-com/](https://apis.io/providers/insumermodel-com/)** — or go straight to one of the APIs or properties below.
 
 ### APIs (10)
 
@@ -89,18 +89,25 @@ Everything profiled for insumermodel-com is published on APIs.io rather than in 
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [insumermodel-com-mcp.yml](https://apis.io/servers/insumermodel-com/insumermodel-com-mcp-yml/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Insumermodel Com Agentic Access](https://apis.io/agentic-access/insumermodel-com/insumermodel-com-agentic-access/)
+- [InsumerAPI Agentic Access](https://apis.io/agentic-access/insumermodel-com/insumermodel-com-agentic-access/)
 
-#### JSON Schema (6)
+#### JSON Schema (7)
 
 The data models the API reads and writes.
 
 - [ChainId](https://apis.io/schemas/insumermodel-com/insumermodel-com-chain-id/)
 - [Condition](https://apis.io/schemas/insumermodel-com/insumermodel-com-condition/)
+- [Meta](https://apis.io/schemas/insumermodel-com/insumermodel-com-meta/)
 - [NftConfig](https://apis.io/schemas/insumermodel-com/insumermodel-com-nft-config/)
 - [SenderSignature](https://apis.io/schemas/insumermodel-com/insumermodel-com-sender-signature/)
 - [TokenConfig](https://apis.io/schemas/insumermodel-com/insumermodel-com-token-config/)
@@ -116,15 +123,27 @@ Linked-data contexts for the provider's vocabulary.
 
 Spectral rulesets for the provider's contracts.
 
-- [insumermodel-com API Rules](https://apis.io/rules/insumermodel-com/insumermodel-com-rules/)
+- [InsumerAPI API Rules](https://apis.io/rules/insumermodel-com/insumermodel-com-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Insumermodel Com Authentication](https://apis.io/security/insumermodel-com/insumermodel-com-authentication/)
-- [Insumermodel Com Domain Security](https://apis.io/security/insumermodel-com/insumermodel-com-domain-security/)
-- [Insumermodel Com Vulnerability Disclosure](https://apis.io/security/insumermodel-com/insumermodel-com-vulnerability-disclosure/)
+- [InsumerAPI Authentication](https://apis.io/security/insumermodel-com/insumermodel-com-authentication/)
+- [InsumerAPI Domain Security](https://apis.io/security/insumermodel-com/insumermodel-com-domain-security/)
+- [InsumerAPI Vulnerability Disclosure](https://apis.io/security/insumermodel-com/insumermodel-com-vulnerability-disclosure/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [InsumerAPI Plans Pricing](https://apis.io/plans/insumermodel-com/insumermodel-com-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [InsumerAPI Rate Limits](https://apis.io/rate-limits/insumermodel-com/insumermodel-com-rate-limits/)
 
 ## Where to find this API
 
@@ -135,6 +154,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://insumermodel.com/developers/quickstart/)
 - [API reference](https://insumermodel.com/openapi.json)
 - [Pricing](https://insumermodel.com/pricing/)
+- [Sign up](https://insumermodel.com/developers/quickstart/)
 - [Support](https://insumermodel.com/contact/)
 - [Changelog](https://insumermodel.com/developers/changelog/)
 - [Blog](https://insumermodel.com/blog/)
@@ -144,23 +164,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 57.9** — strong · rubric 0.25.0 · scored 2026-10-30
+**Kin Score 67.7** — exemplar · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 65.0 |
-| Contract quality | 64.3 |
-| Contract governance | 79.1 |
-| Operational transparency | 31.6 |
+| Discoverability | 85.0 |
+| Contract quality | 75.2 |
+| Contract governance | 22.0 |
+| Operational transparency | 45.7 |
 | Developer ergonomics | 70.7 |
-| Access clarity | 31.6 |
+| Access clarity | 71.9 |
 
-**Agent readiness 49.9** — agent-ready (gated down from agent-native)
+**Agent readiness 46.9** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
@@ -171,7 +191,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | unknown |
 | Well Known Catalog | yes |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
@@ -180,6 +200,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | yes |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 27.7** — Payments
 
@@ -189,7 +214,7 @@ The rubric is published at [github.com/api-evangelist/kin-score](https://github.
 
 API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
 
-The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for insumermodel-com: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for InsumerAPI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
 
 ## Open an issue
 
